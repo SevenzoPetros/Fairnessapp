@@ -20,7 +20,7 @@ const About = () => {
           <div>
             <h1 className="text-3xl font-bold tracking-tight mb-2">About EquaHealth AI</h1>
             <p className="text-muted-foreground">
-              Building fair and unbiased healthcare prediction models
+              Building fair and unbiased AI prediction models
             </p>
           </div>
 
@@ -28,7 +28,7 @@ const About = () => {
             <h2 className="text-2xl font-semibold">Our Mission</h2>
             <p className="text-muted-foreground">
               EquaHealth AI is dedicated to developing fair and unbiased artificial intelligence solutions 
-              for healthcare applications. We believe that AI in healthcare should serve all populations 
+              for various applications. We believe that AI should serve all populations 
               equally, without discriminating based on age, gender, ethnicity, or other protected attributes.
             </p>
           </section>
@@ -46,7 +46,7 @@ const About = () => {
               <div className="space-y-2">
                 <h3 className="text-lg font-medium">Bias Detection & Mitigation</h3>
                 <p className="text-muted-foreground">
-                  We provide comprehensive tools for detecting and mitigating bias in healthcare AI models, 
+                  We provide comprehensive tools for detecting and mitigating bias in AI models, 
                   helping organizations maintain high standards of fairness.
                 </p>
               </div>

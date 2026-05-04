@@ -62,15 +62,15 @@ const Contact = () => {
                 <div className="space-y-2">
                   <h3 className="text-lg font-medium">Email</h3>
                   <p className="text-muted-foreground">
-                    support@equahealth.ai
+                    support@fairnessai.com
                   </p>
                 </div>
                 <div className="space-y-2">
                   <h3 className="text-lg font-medium">Office</h3>
                   <p className="text-muted-foreground">
                     123 AI Street<br />
-                    Tech City, TC 12345<br />
-                    United States
+                    Fairness City, FC 12345<br />
+                    Zimbabwe
                   </p>
                 </div>
                 <div className="space-y-2">
